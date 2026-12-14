@@ -9,7 +9,7 @@ by delphicchen, with added support for the Thermal Master P3 (Android only).
   [thermal-master-viewer](https://github.com/ferrolho/thermal-master-viewer)
   by ferrolho (Apache-2.0), which builds on
   [p3-ir-camera](https://github.com/jvdillon/p3-ir-camera) by jvdillon.
-- The driver was written with the help of Claude (Anthropic).
+- The driver was written alsmost by Claude (Anthropic), i just copy-paste commands.
 - Tested on a real P3 (universal build). P1 is untested.
 - High gain only (-20…150 °C).
 - Noncommercial use only, see [LICENSE](LICENSE).
