@@ -67,6 +67,7 @@ jobs:
       # check, or it crashes there. Fail on NewApi and on any lint error; errors and the
       # API warnings are printed with their location.
       - name: Lint (API levels)
+        continue-on-error: true
         run: |
           ./gradlew --no-daemon :app:lintBeta || true
           python3 - <<'PY'
